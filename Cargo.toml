@@ -1,0 +1,25 @@
+[package]
+name = "dirb-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Classic directory brute forcer in Rust — port of dirb (Ruby)"
+authors = ["fzsys-com <windose2000@qq.com>"]
+keywords = ["w, e, b, ,,  , d, i, r, e, c, t, o, r, y, ,,  , b, r, u, t, e, -, f, o, r, c, e, ,,  , s, e, c, u, r, i, t, y"]
+categories = ["command-line-utilities", "networking"]
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "rustls-tls", "gzip"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+futures = "0.3"
+regex = "1"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+url = "2"
+
+[[bin]]
+name = "dirb"
+path = "src/main.rs"
